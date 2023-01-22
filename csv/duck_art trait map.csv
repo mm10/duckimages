@@ -1,0 +1,244 @@
+Trait Category,Trait ID,Trait Name
+bg,0,
+bg,1,Indigo
+bg,2,Eggplant
+bg,3,Sky
+bg,4,Mint
+bg,5,Grass
+bg,6,Waves
+bg,7,Peach
+bg,8,Taffy
+bg,9,Cornflower
+bg,10,Clouds
+bg,11,Holographic
+bg,12,Rain
+bg,13,Stars
+bg,14,Foam
+bg,15,Confetti
+bg,16,Banana
+bg,95,Disco
+bg,96,Night
+bg,97,Red Diamonds
+bg,98,Sunset
+bg,99,Fire
+body,0,
+body,1,Yellow Rubber
+body,85,Strawberry
+body,86,Alien
+body,87,Peacock
+body,88,Demon
+body,89,Gold
+body,90,Swan
+body,91,Devil
+body,92,Bubble
+body,93,Holographic
+body,94,Purple
+body,95,Upside Down
+body,96,Human
+body,97,Orange
+body,98,Toilet Paper
+body,99,Animated
+tattoo,0,
+tattoo,1,Anchor
+tattoo,2,Fish
+tattoo,3,Ethereum
+tattoo,4,Broken Heart
+tattoo,5,Star
+tattoo,6,Butterfly
+tattoo,7,Cat
+tattoo,8,Planet
+tattoo,9,Slime
+tattoo,10,Music Note
+tattoo,11,Spiral
+tattoo,12,Moon
+tattoo,13,Eye
+tattoo,14,Yin-Yang
+head,0,
+head,1,Fish
+head,2,Angel Halo
+head,3,Unicorn Horn
+head,4,Purple Cap
+head,5,Red Cap
+head,6,Spikes
+head,7,Bubbles
+head,8,Foam
+head,9,Toothbrush
+head,10,Cotton Swab
+head,11,Mohawk
+head,12,Toilet Paper
+head,13,Devil Horns
+head,14,Slick Hair
+head,15,Orange Sweatband
+head,16,Shower Cap
+head,17,Gold Crown
+head,18,Octopus
+head,19,Orange Beanie
+head,20,Party Hat
+head,21,Dizzy
+head,22,Headphones
+head,23,Aquarium
+head,24,Horn
+head,25,Shave Foam
+head,26,Flower
+head,27,Plunger
+head,28,Toothpaste
+head,29,Towel
+head,30,Goosebumps
+head,31,Horns
+head,32,Mindblown
+head,33,Eggshell
+head,34,Bandage
+head,35,Frills
+head,36,Pilot Hat
+head,37,Beer Cap
+head,38,Crab
+head,39,White Sweatband
+head,40,Confetti
+head,41,Red Beanie
+head,42,Purple Beanie
+head,43,White Beanie
+head,44,Antenna
+head,45,Brain
+head,46,Bunny Ears
+head,47,Trapper Hat
+head,48,Cat Ears
+head,49,Snorkel
+head,50,Pigeon
+head,51,Ladybug
+head,52,Rubber Duck
+head,53,Toilet Brush
+head,54,Red Bandana
+head,55,White Bandana
+head,56,Rainbow Hat
+head,57,Coffee Cup
+head,58,Lifesaver
+head,59,Eggplant
+head,60,Puffballs
+head,61,Whiskey Glass
+head,62,Space Helmet
+head,63,Cat
+head,64,Shark Fin
+head,65,Quiff Hair
+head,66,Rainbow Sweatband
+head,67,Donut
+shirt,0,
+shirt,1,Teal
+shirt,2,White
+shirt,3,Red
+shirt,4,Purple
+shirt,5,Orange
+shirt,6,Black
+shirt,7,Bee
+shirt,8,Hawaii
+shirt,9,Suspenders
+shirt,10,Holographic
+shirt,11,Zebra
+shirt,12,Rainbow
+shirt,13,Stars
+shirt,14,Hearts
+shirt,15,Vest
+shirt,16,White Fur
+shirt,17,Purple Fur
+shirt,18,Orange Fur
+shirt,19,Black Fur
+shirt,20,Funky
+neck,0,
+neck,1,Teal Band
+neck,2,White Tie
+neck,3,Red Band
+neck,4,Red Necklace
+neck,5,Pearl Necklace
+neck,6,Red Bandana
+neck,7,Lifesaver
+neck,8,Heart Necklace
+neck,9,Party Ribbon
+neck,10,Gold Necklace
+neck,11,Red Scarf
+neck,12,Orange Scarf
+neck,13,White Bandana
+neck,14,Red Tie
+neck,15,Chain
+neck,16,Peace Necklace
+neck,17,Cat
+neck,18,Studded Collar
+neck,19,Red Bow
+neck,20,White Bow
+neck,21,Snake
+neck,22,Handcuffs
+neck,23,Purple Cape
+neck,24,Red Cape
+neck,25,Purple Tie
+neck,26,Flowers
+neck,27,White Fur
+beak,0,
+beak,1,Chill
+beak,2,Open
+beak,3,Scream
+beak,4,Smile
+beak,5,Tongue
+beak,6,Bubble Gum
+beak,7,Rainbow
+beak,8,Fangs
+beak,9,Dragon
+beak,10,Red Ribbon
+beak,11,Bandage
+beak,12,Open Smile
+beak,13,Fish
+beak,14,Pool Ball
+beak,15,Water
+beak,16,Rubber Duck
+beak,17,Pill
+beak,18,Red
+beak,19,Soccer Ball
+beak,20,Gold
+beak,21,Joint
+beak,22,Whiskey Glass
+beak,23,Butterfly
+beak,24,Purple Ribbon
+beak,25,Pacifier
+beak,26,Pipe
+beak,27,Snake
+beak,28,Angry
+beak,29,Yellow Ribbon
+beak,30,Microphone
+beak,31,Football
+beak,32,Bubbles
+beak,33,Gold Joint
+eyes,0,
+eyes,1,Chill
+eyes,2,Three Eyes
+eyes,3,Shock
+eyes,4,Sleep
+eyes,5,Angry
+eyes,6,Happy
+eyes,7,Sunglasses
+eyes,8,Wink
+eyes,9,Squinting
+eyes,10,Skeptic
+eyes,11,Tired
+eyes,12,Stars
+eyes,13,Popping
+eyes,14,Dizzy
+eyes,15,Robot
+eyes,16,Purple Mask
+eyes,17,Square
+eyes,18,Hearts
+eyes,19,Glossy
+eyes,20,Scar
+eyes,21,Flowers
+eyes,22,Tense
+eyes,23,Red Mask
+eyes,24,Laser
+eyes,25,Eyelashes
+eyes,26,Glasses
+eyes,27,Bubbles
+eyes,28,Red
+eyes,29,Fox Mask
+eyes,30,Orange Glasses
+eyes,31,Teal Glasses
+eyes,32,Cat Mask
+cover,0,
+cover,1,Shower Curtain
+cover,2,Foam
+cover,3,Water
+cover,4,Whiskey
